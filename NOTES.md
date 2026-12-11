@@ -1,3 +1,3 @@
-Airwave TV 1.0.1
+Airwave TV 1.0.2
 
-- New app icon and TV banner: the Airwave bars now sit above the TV pill, matching the other Torus TV apps.
+- Fixed: after choosing Podcasts, National or any other place from the side menu, Right now goes into the page and folds the menu away.
