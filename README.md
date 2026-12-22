@@ -30,6 +30,8 @@ Airwave for the big screen: about 1,900 UK stations by region and town, around 5
 
 - **Follow shows:** Top charts, Independent Voices and search, with new episodes on Home.
 - **Downloads:** Keep episodes on the TV to play without waiting.
+- **Next, Previous and what's up next:** Move between episodes with the remote. An empty queue carries on with the same show.
+- **Notes and chapters:** Read the full notes on the TV and jump to a chapter.
 - **Skip and speed:** 10 seconds back and 30 forward by default, both changeable, and play speed.
 
 ### Easy on the eye
