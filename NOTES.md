@@ -1,7 +1,6 @@
-Airwave TV 1.1.2: the update box now asks again each time the app is reopened.
+Airwave TV 1.1.3: looks for updates every time it is opened, and every hour while it is left open.
 
-- When a new version is out on torusapps.com, a box comes up by itself with Update now and Later.
-- Update now downloads the new version from torusapps.com, checks it is genuine and installs it. Your favourites, podcasts and settings stay.
-- Later now asks again every time Airwave TV is reopened, including when it was left running in the background.
+- Airwave TV looks for a new version every time it is opened, instead of at most once an hour.
+- While it is left open on its home screen it looks again every hour, so the update box comes up without having to reopen the app.
 
 Installs over the earlier version and keeps everything.
