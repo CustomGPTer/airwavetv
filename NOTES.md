@@ -1,11 +1,8 @@
-Airwave TV 1.1.0
+Airwave TV 1.1.1: the app now tells you when an update is ready.
 
-- Next and Previous episode buttons on the podcast player and on the remote's own keys, and a card showing what's up next.
-- Notes and chapters: full episode notes, and chapters you can jump to.
-- Recently played in Podcasts, and the number of episodes waiting in Up next.
-- Choose show by show whether new episodes download, and see when a download has failed.
-- Fixed: taking a show out of My podcasts while on its page left it loading for ever.
-- Fixed: sorting local radio, the skip buttons showing the wrong number of seconds, badges covering artwork, and the selection getting lost when hiding a kind of station.
-- The monthly podcast list refresh works, and extending the sleep timer brings the volume back up.
+- When a new version is out on torusapps.com, a box comes up by itself with Update now and Later.
+- Update now downloads the new version from torusapps.com, checks it is genuine and installs it. Your favourites, podcasts and settings stay.
+- Later asks again the next time Airwave TV is opened. The box waits while Now Playing is open.
+- Airwave TV now looks for updates each time it is opened (at most once an hour), when update checks are switched on in Settings.
 
-No new permissions. Installs over the earlier version and keeps everything.
+Installs over the earlier version and keeps everything.
