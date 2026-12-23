@@ -50,6 +50,7 @@ Airwave for the big screen: about 1,900 UK stations by region and town, around 5
 - **Official download:** [torusapps.com/airwavetv](https://torusapps.com/airwavetv/), with the app's screens, release notes and privacy X-ray.
 - **From GitHub:** the APK is attached to each release on the [Releases page](https://github.com/CustomGPTer/airwavetv/releases).
 - **Needs:** Android 7 or later. **Works on:** Android TV.
+- **Update box:** When a new version is out on torusapps.com, a box offers Update now or Later. Update now downloads it, checks it is genuine and installs it; Later asks again the next time the app is opened.
 - **Updates:** the free [Torus Apps](https://torusapps.com/torusapps/) app installs every Torus app and keeps them up to date.
 
 ## Privacy
